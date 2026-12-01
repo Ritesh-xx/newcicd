@@ -75,6 +75,7 @@ jobs:
     needs: ci
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    environment: production
 
     steps:
       - name: Checkout source code
